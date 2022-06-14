@@ -1,4 +1,6 @@
 # Summary
+
+## Items
 ### Soul Stealing Candle
 * [Soul-Stealing Candle](#)
 * [Upgraded Soul-Stealing Candle](#)
