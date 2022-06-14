@@ -1,6 +1,6 @@
 Welcome to the Invokable-Mounts wiki!
 
-Invokable Mounts is a minecraft mod for minecraft `1.19`
+Invokable Mounts is a minecraft mod for **minecraft** `1.19`
 
 
 ## Concept
