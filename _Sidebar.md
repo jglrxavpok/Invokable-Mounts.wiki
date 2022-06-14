@@ -1,5 +1,14 @@
 # Summary
 
+## Gameplay
+* [Capture a soul](#)
+* [Use the Invocation](#)
+* [Pig](#)
+* [horse](#)
+* [Strider](#)
+* [Phantom](#)
+* [Dragon](#)
+
 ## Items
 
 ### [↗](#) Soul Stealing Candle
