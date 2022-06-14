@@ -3,11 +3,11 @@
 ## Gameplay
 * [Capture a soul](#)
 * [Use the Invocation](#)
-* [Pig](#)
-* [horse](#)
-* [Strider](#)
-* [Phantom](#)
-* [Dragon](#)
+* [Pig mobility](#)
+* [Horse mobility](#)
+* [Strider mobility](#)
+* [Phantom mobility](#)
+* [Dragon mobility](#)
 
 ## Items
 
