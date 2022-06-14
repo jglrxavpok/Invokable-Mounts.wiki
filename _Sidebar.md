@@ -1,4 +1,4 @@
-# Summary
+# Table of Contents
 
 ## Gameplay
 * [Capture a soul](#)
