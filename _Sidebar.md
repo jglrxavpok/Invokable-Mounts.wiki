@@ -30,5 +30,4 @@
 * [Phantom Invocation](#)
 * [Dragon Invocation](#)
 
-***
 Invokable Mounts 1.19
