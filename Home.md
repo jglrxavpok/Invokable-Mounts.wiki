@@ -11,5 +11,5 @@ Discover a new way to explore or travel in your minecraft world. Summon a mount 
 
 * **Is the mod available for download?** — _Not for the moment_
 * **Will it be available in multiplayer?** — _It is very likely that the mod works in multiplayer_
-* **Does it require another mod to work?** — _The mod runs with CurseForge, so it is necessary to download it to make it work_
+* **Does it require another mod to work?** — _No. The only **requirement** will be Forge._
 
