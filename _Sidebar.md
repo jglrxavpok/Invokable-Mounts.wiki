@@ -13,17 +13,12 @@
 
 ## Items
 
-#### Soul Stealing Candles
 * [Soul-Stealing Candle](#)
 * [Upgraded Soul-Stealing Candle](#)
-
-#### Souls
 * [Pig Soul](#)
 * [Horse Soul](#)
 * [Strider Soul](#)
 * [Phantom Soul](#)
-
-#### Invocation Lanterns 
 * [Pig Invocation](#)
 * [Horse Invocation](#)
 * [Strider Invocation](#)
