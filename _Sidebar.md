@@ -1,7 +1,7 @@
 # Summary
 
 ## Items
-
+> item list and various crafts of the mod
 ### Soul Stealing Candle [↗](#)
 * [Soul-Stealing Candle](#)
 * [Upgraded Soul-Stealing Candle](#)
