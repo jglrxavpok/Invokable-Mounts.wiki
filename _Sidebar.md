@@ -1,7 +1,7 @@
 # Table of Contents
 
 ## Gameplay
-* [Capture a soul](/Gameplay)
+* [Capture a soul](https://github.com/jglrxavpok/Invokable-Mounts/wiki/Gameplay)
 * [Use the Invocation](#)
 
 ## Mount
