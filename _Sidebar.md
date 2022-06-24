@@ -1,7 +1,7 @@
 # Table of Contents
 
 ## Gameplay
-* [Capture a soul](#)
+* [Capture a soul](/Gameplay)
 * [Use the Invocation](#)
 
 ## Mount
