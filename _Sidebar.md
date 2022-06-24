@@ -10,18 +10,4 @@
 * [Phantom](#)
 * [Dragon](#)
 
-## Items
-
-* [Soul-Stealing Candle](#)
-* [Upgraded Soul-Stealing Candle](#)
-* [Pig Soul](#)
-* [Horse Soul](#)
-* [Strider Soul](#)
-* [Phantom Soul](#)
-* [Pig Invocation](#)
-* [Horse Invocation](#)
-* [Strider Invocation](#)
-* [Phantom Invocation](#)
-* [Dragon Invocation](#)
-
 `Invokable Mounts 1.19`
